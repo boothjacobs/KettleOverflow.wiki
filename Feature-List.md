@@ -1,26 +1,27 @@
-## --login, sign up
-* --users must be logged in to ask or answer a question
-* --home page for unlogged in users
-* --landing page for logins (redirect to previous page)?
+## 1. Login, sign up
+* Users must be logged in to ask or answer a question
+* Home page for unlogged in users
+* On logging in, users are redirected to their previous page
 
 (bonus?) customizable profile for each account
 
 ## --Ask Questions
-* post: text editor
-* edit and delete
-* bonus: categories/tags
-* bonus: code snippets/images?
+* Logged in users can post a question using a text editor.
+* The user that created the question can edit and delete it.
+* Bonus: categories/tags
+* Bonus: code snippets/images?
 
 
 ## --Answer Questions
-* post
-* reply threads--bonus? join table?
-* edit and delete
-* (bonus) answer as a guest
+* Logged in users can post an answer (reply) to a question
+* The user that created the answer can edit and delete it.
+* Reply threads--bonus? Requires a join table?
+* Bonus: answer as a guest
 
 ## --Search Question
-* accessible w/o login
+* Anyone can search and read questions
 
 ## --Upvote/Downvote Answer
-* should be associated with users--only available to logged in users
-* removable (undoable)
+* Logged in users can up- or downvote an answer
+* The user that voted can remove their vote
+* All users can see number of votes on a post
