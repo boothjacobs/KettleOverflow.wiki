@@ -2,8 +2,7 @@
 * Users must be logged in to ask or answer a question
 * Home page for unlogged in users
 * On logging in, users are redirected to their previous page
-
-(bonus?) customizable profile for each account
+* Bonus: customizable profile for each account
 
 ## --Ask Questions
 * Logged in users can post a question using a text editor.
