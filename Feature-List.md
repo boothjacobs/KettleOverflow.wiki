@@ -8,11 +8,13 @@
 ## --Ask Questions
 * post: text editor
 * edit and delete
+* bonus: categories/tags
+* bonus: code snippets/images?
 
 
 ## --Answer Questions
 * post
-* reply threads
+* reply threads--bonus? join table?
 * edit and delete
 * (bonus) answer as a guest
 
