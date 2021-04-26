@@ -7,7 +7,7 @@
 ## --Ask Questions
 * Logged in users can post a question using a text editor.
 * The user that created the question can edit
-> Stack Overflow does not allow deletion of questions for archival purposes
+        Stack Overflow does not allow deletion of questions for archival purposes
 * Bonus: categories/tags
 * Bonus: code snippets/images?
 
