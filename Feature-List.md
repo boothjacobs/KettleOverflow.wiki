@@ -6,19 +6,20 @@
 
 ## --Ask Questions
 * Logged in users can post a question using a text editor.
-* The user that created the question can edit and delete it.
+* The user that created the question can edit
+> Stack Overflow does not allow deletion of questions for archival purposes
 * Bonus: categories/tags
 * Bonus: code snippets/images?
 
-
 ## --Answer Questions
 * Logged in users can post an answer (reply) to a question
-* The user that created the answer can edit and delete it.
+* The user that created the answer can edit and delete it
 * Reply threads--bonus? Requires a join table?
 * Bonus: answer as a guest
 
 ## --Search Question
 * Anyone can search and read questions
+* Search results page is limited to 10 results per page
 
 ## --Upvote/Downvote Answer
 * Logged in users can up- or downvote an answer
