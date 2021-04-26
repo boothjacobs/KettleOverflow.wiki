@@ -20,4 +20,5 @@
 * accessible w/o login
 
 ## --Upvote/Downvote Answer
-* should be associated with users
+* should be associated with users--only available to logged in users
+* removable (undoable)
