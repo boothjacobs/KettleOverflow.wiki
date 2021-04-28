@@ -39,7 +39,7 @@
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id          | integer   | not null, primary key |
-| upvote      | boolean   |  not null |
+| upVote      | boolean   |  not null |
 | userId      | integer   | not null, indexed, foreign key |
 | questionId  | integer   | indexed, foreign key |
 
@@ -48,6 +48,6 @@
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id          | integer   | not null, primary key |
-| upvote      | boolean   |  not null |
+| upVote      | boolean   |  not null |
 | userId      | integer   | not null, indexed, foreign key |
 | answerId    | integer   | indexed, foreign key | 
