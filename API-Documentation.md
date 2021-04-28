@@ -1,6 +1,6 @@
-## API-Routes
+# API-Routes
 
-### User
+## User
 POST (to create)
    * /users
 
@@ -8,7 +8,7 @@ PUT (to update)
    * /users/:id
 
 
-### Questions
+## Questions
 POST (to create)
    * /questions
 
@@ -16,7 +16,8 @@ PUT (to update)
    * /questions/:id
 
 
-### Answers
+
+## Answers
 POST (to create)
    * /answers
 
@@ -27,7 +28,8 @@ DELETE (to remove answer)
    * /answers/:id
 
 
-### Question-Vote
+
+## Question-Vote
 POST (to create new vote)
    * /questions/:id/upVotes
 
@@ -35,7 +37,8 @@ DELETE (to remove vote)
    * /questions/:id/upVotes
 
 
-### Answer-Vote
+
+## Answer-Vote
 POST (to create new vote)
    * /answers/:id/upVotes
 
