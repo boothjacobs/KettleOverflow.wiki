@@ -34,7 +34,7 @@
 | created-at  | datetime  | not null | 
 | updated-at  | datetime  | not null | 
 
-## `Question voteScore`
+## `questionVote`
 ***
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
@@ -43,7 +43,7 @@
 | userId      | integer   | not null, indexed, foreign key |
 | questionId  | integer   | indexed, foreign key |
 
-## `Answer voteScore`
+## `answerVote`
 ***
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
