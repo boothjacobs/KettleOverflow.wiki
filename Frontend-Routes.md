@@ -37,6 +37,7 @@ Displays a selected question to user, as well as provide an answer form to respo
  * `PUT /questions/:id`
  * `POST /answers`
  * `PUT /answers/:id`
-Allows a user to delete an answer they've posted.
+
+Features a button to allow a user to delete an answer they've posted.
 Also allows the user to upvote/downvote the question or any of the answers corresponding to it. 
  
