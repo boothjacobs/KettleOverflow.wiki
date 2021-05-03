@@ -9,7 +9,7 @@
 | id      | integer      |      not null, primary key      |
 | username   | string        |   not null         |
 | email   | string        |   not null, indexed, unique         |
-| hashed password | string | not null |
+| hashed_password | string | not null |
 | created-at   | datetime       |   not null         |
 | updated-at   | datetime        |   not null         |
 
