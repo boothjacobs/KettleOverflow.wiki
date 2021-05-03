@@ -14,6 +14,12 @@ Display a log-in form for user.
  * `POST /users/login`
 
 ***
+## `/logout`
+
+Log the user out and redirect to Home Page.
+ * `POST /users/logout`
+
+***
 ## `/signup`
 Display a sign-up form for the user. 
  * `GET /users/signup`
