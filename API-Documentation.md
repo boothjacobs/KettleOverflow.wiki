@@ -6,14 +6,14 @@ DELETE (to remove answer)
 
 ## Question-Vote
 POST (to create new vote--up vs down represented by a Boolean)
-   * /questions/:id/upVotes
+   * /questions/:id/votes
 
 DELETE (to remove vote)
-   * /questions/:id/upVotes
+   * /questions/:id/votes
 
 ## Answer-Vote
 POST (to create new vote)
-   * /answers/:id/upVotes
+   * /answers/:id/votes
 
 DELETE (to remove vote)
-   * /answers/:id/upVotes
+   * /answers/:id/votes
