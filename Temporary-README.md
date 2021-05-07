@@ -1,23 +1,20 @@
 # Kettle Overflow
 
-What we need in this README
+## Index
+[Feature List](https://github.com/boothjacobs/KettleOverflow/wiki/Feature-List)
+[Database Schema](https://github.com/boothjacobs/KettleOverflow/wiki/Database-Schema)
+[Frontend Routes](https://github.com/boothjacobs/KettleOverflow/wiki/Frontend-Routes)
+[API Documentation](https://github.com/boothjacobs/KettleOverflow/wiki/API-Documentation)
 
-1 - And index with Links to the following:
-Feature list document
-Database Schema 
-frontend routes document
-API routes document (if you have a backend API)
-
-Additional Necessary Info:
-List the technologies used at the top of your README for increased visibility
-Name of the project
-Link to live site
-Summary of what the project is and what it does
-Screenshots of your app in action (once completed) (assuming we are not doing this yet?)
-Instructions on how to build/run the project (installation instructions) - do we have any install instructions?
-List of techs/languages/plugins/APIs used
-To-dos/future features
-Technical implementation details
-Anything you had to stop and think about before building
-Descriptions of particular challenges
-Snippets or links to see code for these
+## Additional Necessary Info:
+1. List the technologies used at the top of your README for increased visibility
+2. Link to live site
+3. Summary of what the project is and what it does
+4. Screenshots of your app in action (once completed) (assuming we are not doing this yet?)
+5. Instructions on how to build/run the project (installation instructions) - do we have any install instructions?
+6. List of techs/languages/plugins/APIs used
+7. To-dos/future features
+8. Technical implementation details
+9. Anything you had to stop and think about before building
+10. Descriptions of particular challenges
+11. Snippets or links to see code for these
