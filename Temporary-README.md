@@ -14,6 +14,9 @@
 5. Instructions on how to build/run the project (installation instructions) - do we have any install instructions?
 6. List of techs/languages/plugins/APIs used
 7. To-dos/future features
+(could put our bonuses in here?
+* Bonus: customizable profile for each account
+
 8. Technical implementation details
 9. Anything you had to stop and think about before building
 10. Descriptions of particular challenges
