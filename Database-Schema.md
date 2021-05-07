@@ -20,8 +20,8 @@
 | id          | integer   | not null, primary key |
 | content     | string    | not null |
 | userId      | integer   | not null, foreign key |
-| created-at  | datetime  | not null |
-| updated-at  | datetime  | not null | 
+| createdAt  | datetime  | not null |
+| updatedAt  | datetime  | not null | 
 
 ## `Answers`
 ***
