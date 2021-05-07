@@ -14,7 +14,6 @@
 * Logged in users can post an answer (reply) to a question
 * The user that created the answer can edit and delete it
 * Reply threads--bonus? Requires a join table?
-* Bonus: answer as a guest
 
 ## 4. Search Question
 * Anyone can search and read questions
