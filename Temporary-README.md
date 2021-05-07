@@ -1,10 +1,10 @@
 # Kettle Overflow
 
 ## Index
-[Feature List](https://github.com/boothjacobs/KettleOverflow/wiki/Feature-List)
-[Database Schema](https://github.com/boothjacobs/KettleOverflow/wiki/Database-Schema)
-[Frontend Routes](https://github.com/boothjacobs/KettleOverflow/wiki/Frontend-Routes)
-[API Documentation](https://github.com/boothjacobs/KettleOverflow/wiki/API-Documentation)
+* [Feature List](https://github.com/boothjacobs/KettleOverflow/wiki/Feature-List)
+* [Database Schema](https://github.com/boothjacobs/KettleOverflow/wiki/Database-Schema)
+* [Frontend Routes](https://github.com/boothjacobs/KettleOverflow/wiki/Frontend-Routes)
+* [API Documentation](https://github.com/boothjacobs/KettleOverflow/wiki/API-Documentation)
 
 ## Additional Necessary Info:
 1. List the technologies used at the top of your README for increased visibility
