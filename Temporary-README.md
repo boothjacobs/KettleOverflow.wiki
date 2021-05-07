@@ -8,8 +8,5 @@
 
 ## Additional Necessary Info:
 4. Screenshots of your app in action (once completed) (assuming we are not doing this yet?)
-7. To-dos/future features
-(could put our bonuses in here?
-* Bonus: customizable profile for each account
 10. Descriptions of particular challenges
 11. Snippets or links to see code for these
