@@ -8,7 +8,7 @@
 * Logged in users can post a question using a text editor.
 * The user that created the question can edit: Stack Overflow does not allow deletion of questions for archival purposes
 * Bonus: categories/tags
-* Bonus: code snippets/images?
+* Bonus: images
 
 ## 3.Answer Questions
 * Logged in users can post an answer (reply) to a question
